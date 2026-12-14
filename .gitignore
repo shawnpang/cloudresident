@@ -1,7 +1,3 @@
-node_modules/
-dist/
-.astro/
-.vercel/
+.DS_Store
 .env
 .env.*
-.DS_Store
