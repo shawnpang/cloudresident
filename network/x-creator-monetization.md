@@ -59,10 +59,6 @@ X 说明旧 Creator Revenue Sharing 自 **2026-08-07** 停止接受新申请，*
 
 有变化；旧 Creator Revenue Sharing 已失效，本页介绍当前替代计划及独立的订阅计划。
 
-## 相关阅读
-
-[X 订阅与支付](../ai/x-premium-subscription-payment.md)
-
 ## 来源
 
 1. [X：Original Content Rewards 官方规则和可用地区](https://help.x.com/en/using-x/original-content-rewards)

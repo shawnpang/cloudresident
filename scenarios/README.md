@@ -15,20 +15,6 @@
 
 [金融基建](../finance/README.md) · [身份与居留](../identity/README.md)
 
-## 订阅 AI
-
-了解官方订阅方式、服务支持地区，以及相关付款信息。
-
-- [Claude 支持地区、订阅与身份验证](../ai/claude-supported-regions-subscription.md)
-- [ChatGPT 支持地区、个人订阅与官方支付](../ai/chatgpt-supported-regions-payment.md)
-- [Gemini 与 Google AI Pro：大陆、香港及订阅条件](../ai/gemini-google-ai-pro-availability.md)
-- [AI 学生优惠：核对真实学籍与官方活动条件](../ai/official-student-ai-offers.md)
-- [AI 账户停用：官方原因、资料准备与申诉](../ai/ai-account-suspension-appeals.md)
-- [PayPal 个人账户：按实际居住地使用](../finance/paypal-by-residence.md)
-- [AI 服务地区、价格与条件比较](../comparisons/ai-availability.md)
-
-[AI 接入](../ai/README.md) · [金融基建](../finance/README.md)
-
 ## 签证
 
 了解签证与居留的公开路径、申请渠道和常见材料。
@@ -45,15 +31,14 @@
 
 ## 做内容
 
-了解网络基础、AI 工具及可能用到的跨境收付款信息。
+了解网络基础及可能用到的跨境收付款信息。
 
 - [X 创作者收益：原创内容奖励、订阅与收款条件](../network/x-creator-monetization.md)
-- [X Premium 与 The X Subscription：官方套餐和支付](../ai/x-premium-subscription-payment.md)
 - [账号安全入门：Passkey、两步验证与登录提醒](../network/account-security.md)
 - [IP 信誉、住宅 IP 与数据中心 IP：如何看待误判](../network/ip-reputation.md)
 - [数字资产支付卡：美国与欧洲居民的资格、牌照和费用](../finance/regulated-stablecoin-cards.md)
 - [个人购汇和跨境汇款：真实用途与官方通道](../finance/foreign-exchange-remittance.md)
 
-[网络与节点](../network/README.md) · [AI 接入](../ai/README.md) · [金融基建](../finance/README.md)
+[网络与节点](../network/README.md) · [金融基建](../finance/README.md)
 
 [返回首页](../README.md)

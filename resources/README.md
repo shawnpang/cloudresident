@@ -9,22 +9,21 @@
 | 账号 | 粉丝数（截至 2026-12-14） | 擅长话题 | 代表性帖子 | 点评与利益披露 |
 | --- | ---: | --- | --- | --- |
 | [@sino_go_global](https://x.com/sino_go_global) | 15,386 | 香港银行、跨境支付 | [帖子](https://x.com/sino_go_global/status/2131911793320816960)（2026-12-13） | 常跟进银行申请入口；新规则应向银行核实。 利益披露：有邀请链接。 |
-| [@niaoshu](https://x.com/niaoshu) | 26,235 | 跨境银行、AI 工具 | [帖子](https://x.com/niaoshu/status/2132110863095992596)（2026-12-13） | 关注实际收款体验；资格以机构页面为准。 |
-| [@Jamesmv49](https://x.com/Jamesmv49) | 14,054 | 在线学习、远程居留、AI | [帖子](https://x.com/Jamesmv49/status/2129736858401694195)（2026-12-07） | 善于发现高关注选题，标题和费用需核对原文。 |
+| [@niaoshu](https://x.com/niaoshu) | 26,235 | 跨境银行 | [帖子](https://x.com/niaoshu/status/2132110863095992596)（2026-12-13） | 关注实际收款体验；资格以机构页面为准。 |
+| [@Jamesmv49](https://x.com/Jamesmv49) | 14,054 | 在线学习、远程居留 | [帖子](https://x.com/Jamesmv49/status/2129736858401694195)（2026-12-07） | 善于发现高关注选题，标题和费用需核对原文。 |
 | [@YunJuMin](https://x.com/YunJuMin) | 14,380 | 香港银行、跨境金融 | [帖子](https://x.com/YunJuMin/status/2130666053323907313)（2026-12-09） | 关注账户收费变化；适用对象需逐项核实。 利益披露：置顶含付费推广。 |
-| [@GuaGua_2016](https://x.com/GuaGua_2016) | 7,801 | 跨境汇款、AI | [帖子](https://x.com/GuaGua_2016/status/2110566425807213004)（2026-10-15） | 提供到账费用的个人经验，不能替代费率表。 |
+| [@GuaGua_2016](https://x.com/GuaGua_2016) | 7,801 | 跨境汇款 | [帖子](https://x.com/GuaGua_2016/status/2110566425807213004)（2026-10-15） | 提供到账费用的个人经验，不能替代费率表。 |
 | [@jpgbmp](https://x.com/jpgbmp) | 6,640 | 美国信用卡、信用记录 | [帖子](https://x.com/jpgbmp/status/2096877847080018332)（2026-09-07） | 讨论押金卡与信用记录，审批条件由银行决定。 |
 | [@yangtingxiao](https://x.com/yangtingxiao) | 12,240 | 香港支付、跨境金融 | [帖子](https://x.com/yangtingxiao/status/2131240446676648230)（2026-12-11） | 追踪支付产品公告，实际支持情况以机构为准。 |
 | [@HiFrey](https://x.com/HiFrey) | 25,178 | 自托管、远程工具、通信 | [帖子](https://x.com/HiFrey/status/2123330836158406738)（2026-11-19） | 分享工具体验，功能与成本应看项目文档。 利益披露：自有工具产品。 |
-| [@mingzlab](https://x.com/mingzlab) | 2,357 | 服务器、家庭网络、AI | [帖子](https://x.com/mingzlab/status/2093321958276649203)（2026-08-28） | 讨论服务器运维和监控需求，具体设置依官方文档。 |
+| [@mingzlab](https://x.com/mingzlab) | 2,357 | 服务器、家庭网络 | [帖子](https://x.com/mingzlab/status/2093321958276649203)（2026-08-28） | 讨论服务器运维和监控需求，具体设置依官方文档。 |
 | [@seanroam](https://x.com/seanroam) | 3,356 | 旅居、香港银行、跨境生活 | [帖子](https://x.com/seanroam/status/2130604936643895723)（2026-12-09） | 分享个人办卡过程，个案不代表普遍获批。 |
-| [@dotey](https://x.com/dotey) | 276,049 | AI 工具、开发与用量 | [帖子](https://x.com/dotey/status/1934397226882601005)（2025-06-15） | 从开发者视角讨论订阅与 API 成本。 |
 | [@wk95_free](https://x.com/wk95_free) | 4,933 | 美国税务表格、跨境金融 | [帖子](https://x.com/wk95_free/status/2099877903567929594)（2026-09-15） | 有助识别税务表格之间的区别；适用性需向专业人士核对。 |
-| [@app_sail](https://x.com/app_sail) | 37,992 | 香港银行、支付、AI | [帖子](https://x.com/app_sail/status/1976189193853571097)（2025-10-09） | 整理使用体验；账号资料显示有商业合作。 利益披露：有品牌合作。 |
+| [@app_sail](https://x.com/app_sail) | 37,992 | 香港银行、支付 | [帖子](https://x.com/app_sail/status/1976189193853571097)（2025-10-09） | 整理使用体验；账号资料显示有商业合作。 利益披露：有品牌合作。 |
 | [@ClareChan95](https://x.com/ClareChan95) | 5,870 | 香港出行、支付体验 | [帖子](https://x.com/ClareChan95/status/2131273727266394587)（2026-12-11） | 关注移动支付与出行工具；功能以服务商说明为准。 |
 | [@LZRationalnvest](https://x.com/LZRationalnvest) | 29,514 | 跨境税务、金融观察 | [帖子](https://x.com/LZRationalnvest/status/2079202093316132911)（2026-07-20） | 讨论投资收入的税务问题，不应替代个人税务意见。 |
 | [@hejushang8](https://x.com/hejushang8) | 23,504 | 跨境支付、银行产品 | [帖子](https://x.com/hejushang8/status/2130142010938114332)（2026-12-08） | 会更正自己的支付体验，适用条件需另核实。 利益披露：有社群和返现推荐。 |
-| [@cc6pazpo](https://x.com/cc6pazpo) | 4,945 | 香港银行、AI 与开发 | [帖子](https://x.com/cc6pazpo/status/2132339687721496934)（2026-12-14） | 围绕银行选择提出问题，具体条件仍须核对官网。 |
+| [@cc6pazpo](https://x.com/cc6pazpo) | 4,945 | 香港银行 | [帖子](https://x.com/cc6pazpo/status/2132339687721496934)（2026-12-14） | 围绕银行选择提出问题，具体条件仍须核对官网。 |
 
 ## 相关网站与论坛
 
@@ -42,12 +41,6 @@
 - [汇丰香港：手机开户](https://www.hsbc.com.hk/zh-cn/ways-to-bank/mobile-apps/banking/account-opening/)：查阅申请资格和账户收费。
 - [中银香港：手机开户](https://www.bochk.com/dam/more/accountopening/en.html)：查阅不同证件持有人的账户申请条件。
 - [Wise：持有余额的居住地](https://wise.com/help/articles/2813542/where-do-i-need-to-live-to-hold-money-with-wise)：核对余额功能的居住地适用范围。
-- [OpenAI：ChatGPT 支持地区](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries)：查看 ChatGPT 网页及移动应用的支持范围。
-- [OpenAI：API 支持地区](https://developers.openai.com/api/docs/supported-countries)：查看 API 官方支持的国家和地区。
-- [Anthropic：Claude 支持地区](https://support.claude.com/en/articles/8461763-where-can-i-access-claude)：查看 Claude 的地区名单。
-- [Google：Gemini 网页版支持地区](https://support.google.com/gemini/answer/13575153?hl=en)：核对网页版地区及账户类型限制。
-- [Google：个人 AI 计划功能及地区](https://support.google.com/gemini/answer/16275805?hl=en)：查看个人方案和功能限制。
-- [Google：Gemini API 支持地区](https://ai.google.dev/gemini-api/docs/available-regions)：核对开发者产品的独立地区名单。
 - [X：原创内容奖励](https://help.x.com/en/using-x/original-content-rewards)：查阅创作者资格和收款规则。
 - [Apple：旅行时使用 eSIM](https://support.apple.com/en-us/118227)：了解 iPhone 设备兼容性和旅行套餐设置。
 - [DigitalOcean：Droplet 价格](https://www.digitalocean.com/pricing/droplets)：查询云服务器示例价格与计费说明。
