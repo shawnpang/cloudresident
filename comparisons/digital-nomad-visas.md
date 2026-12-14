@@ -1,5 +1,7 @@
 # 数字游民签证与远程工作居留比较
 
+同一内容已并入[身份与居留板块首页的表格速查](../identity/README.md#数字游民与远程工作签证)，详细版本见本页。
+
 > 最后验证时间：2026-12-14 ｜ 状态：有变化
 
 本表基于所列机构的公开资料整理；资格、收费及具体条件以原始条款和申请时页面为准。“待验证”表示尚无足够证据；示例价格不是最终报价。
@@ -14,7 +16,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 阿尔巴尼亚 | 数字移动工作者统一居留许可 | 足够生活收入；固定金额及美元等值待验证 | 是 | 是 | 待验证 | 一般法律规定4周；补正材料情形官方服务页列12周 |
 | 马来西亚 | DE Rantau Nomad Pass | 技术人才 USD 36000/年；非技术人才 USD 60000/年 | 是 | 是 | MDEC项目费：主申请人 MYR 1000；每名受养人 MYR 500；其他费用另计 | 旧FAQ：材料齐后6–8周；2026年9月公告存在延误 |
-| 泰国 | Destination Thailand Visa（DTV） | 月收入门槛未列；资金余额 THB 500000（约 USD 14723），非月收入 | 是 | 是 | 中国领区待验证；仰光使馆示例 USD 400 | 待验证 |
+| 泰国 | Destination Thailand Visa（DTV） | 月收入门槛未列；资金余额 THB 500000（约 USD 14723）或符合要求的担保函，非月收入 | 是 | 是 | 中国领区待验证；仰光使馆示例 USD 400 | 待验证 |
 | 毛里求斯 | Premium Visa | 每名成年 USD 1500/月；每名受养子女 USD 500/月 | 是 | 是 | USD 0 | 官方服务目标2个工作日；非承诺 |
 | 西班牙 | 国际远程工作签证 | 2026年 EUR 2442/月（约 USD 2642）；家庭另计 | 是 | 是 | 中国护照实际费用待验证；北京总领馆一般签证条目 CNY 670，具体适用金额向领馆确认 | 待验证 |
 | 克罗地亚 | 数字游民临时居留 | EUR 3622.50/月（约 USD 3920）；或按停留期证明资金 | 是 | 是 | 境外申请许可 EUR 55.74；D签证 EUR 93或卡 EUR 41.14，依办理路径 | 待验证 |
@@ -37,7 +39,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 阿尔巴尼亚 | 首次最长1年；续期细则待验证 | 本类别计入规则待验证 | 待验证 | [来源1](https://e-albania.al/ServiceDetails/15146) | 2026-12-14 | 在线递交无需身处当地；法律规定首次发证须合法在境内。第68条及2025修订：[来源2](https://asp.gov.al/wp-content/uploads/2025/11/Ligj-PER-TE-HUAJT-2021-06-24-79-perditesuar-2025-PDF.pdf) |
 | 马来西亚 | 初次3–12个月；合资格续期后累计最多4年 | 该项目不提供永居路径 | 待验证 | [来源3](https://www.mdec.my/md-programmes/digital-nomad-pass) | 2026-12-14 | 2026-12-01新框架及收入门槛：[来源4](https://www.mdec.my/api/media/file/Enhanced-DERantau-Pass%20Framework-FAQ-v1_%20NM.pdf)；旧FAQ含所有国籍和境外递交：[来源5](https://mdec.my/static/pdf/derantau/DE%20Rantau%20Pass%20FAQ-Foreign.pdf)；延误公告：[来源6](https://www.mdec.my/expats-announcements/notice-on-de-rantau-pass-application-processing-delays) |
-| 泰国 | 5年多次入境；每次180天，可按规定申请一次不超过180天延期 | 未核实直接路径 | 待验证 | [来源7](https://thaievisa.go.th/visa/dtv-visa) | 2026-12-14 | e-Visa须境外申请；签证本身非居留卡。仰光使馆仅为其他领区示例：[来源8](https://yangon.thaiembassy.org/en/publicservice/destination-thailand-visa-dtv?menu=5d9ee5ccb0f40905b305f052&page=636b8dd1bd89964efa299793)；汇率：[来源9](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261211.pdf) |
+| 泰国 | 5年多次入境；每次180天，每次入境可按规定申请一次不超过180天延期 | 未核实直接路径 | 待验证 | [来源7](https://thaievisa.go.th/visa/dtv-visa) | 2026-12-14 | e-Visa须境外申请；签证本身非居留卡。仰光使馆仅为其他领区示例：[来源8](https://yangon.thaiembassy.org/en/publicservice/destination-thailand-visa-dtv?menu=5d9ee5ccb0f40905b305f052&page=636b8dd1bd89964efa299793)；汇率：[来源9](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261211.pdf) |
 | 毛里求斯 | 最长1年，可申请续期 | 未核实本签证直接路径 | 待验证 | [来源10](https://passport.govmu.org/passport/?page_id=595) | 2026-12-14 | 中国列于官方名单；材料与收入：[来源11](https://edbmauritius.org/wp-content/uploads/2023/12/FAQs-Premium-Visa.pdf)；处理目标：[来源12](https://passport.govmu.org/passport/?page_id=383) |
 | 西班牙 | 境外签证一般不超过1年；境内居留授权条件和期限须按个案确认 | 符合条件的合法连续居住可申请长期居留；非自动 | 待验证 | [来源13](https://www.exteriores.gob.es/Consulados/pekin/es/ServiciosConsulares/Paginas/index.aspx?scca=Visados&scco=China&scd=225&scs=Visados+Nacionales+-+Visado+de+residencia+para+teletrabajo+%28n%C3%B3mada+digital%29) | 2026-12-14 | 2026门槛：[来源14](https://exteriores.gob.es/Consulados/houston/en/ServiciosConsulares/Paginas/Consular/TELEWORK-Visa-%28Digital-Nomad-Visa%29-.aspx)；北京收费：[来源15](https://exteriores.gob.es/Consulados/pekin/es/Comunicacion/Noticias/Documents/202612_lista_completa_tasas.pdf)；长期居留：[来源16](https://ciudadaniaexterior.inclusion.gob.es/web/migraciones/w/50.-autorizacion-de-residencia-de-larga-duracion-ue)；汇率：[来源9](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261211.pdf) |
 | 克罗地亚 | 最长18个月；不足18个月者可按规定申请最长6个月延期；再次申请间隔及其他限制按官网 | 该类别计入长期居留规则待验证 | 是 | [来源17](https://mup.gov.hr/aliens-281621/stay-and-work-281622/temporary-stay-of-digital-nomads/286833?big=0) | 2026-12-14 | 内政部明确生物识别卡需本人办理；汇率：[来源9](https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/12/20261211.pdf) |

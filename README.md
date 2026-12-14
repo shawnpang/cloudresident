@@ -19,10 +19,10 @@
 
 | 板块或文档 | 内容 |
 | --- | --- |
-| [身份与居留](identity/README.md) | 签证、居留路径和申请材料 |
-| [金融基建](finance/README.md) | 银行账户、税号、信用卡与跨境收付款 |
-| [网络与节点](network/README.md) | 网络基础、云服务器、安全与问题排查 |
-| [对比表](comparisons/README.md) | 数字游民签证、香港银行、合规数字资产卡与 VPS 对比，附 CSV 数据 |
+| [身份与居留](identity/README.md) | 表格速查：远程工作签证、人才计划、税号与在线学习 |
+| [金融基建](finance/README.md) | 表格速查：银行账户、税号、支付卡与跨境收付款 |
+| [网络与节点](network/README.md) | 表格速查：VPS、出行联网、账号与家庭网络安全、创作者收益 |
+| [对比表](comparisons/README.md) | 已并入各板块表格；详细对比和 CSV 仍保留 |
 | [资料与社区](resources/README.md) | 官方入口、社区网站与有价值的 X 博主；收录不代表推荐或背书 |
 | [场景导航](scenarios/README.md) | 从开户、签证和做内容出发 |
 | [文章模板](TEMPLATE.md) | 文章的结构和填写提示 |

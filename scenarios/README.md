@@ -11,9 +11,9 @@
 - [欧元收款资料与 IBAN：Wise 和 iFAST 如何核对资格](../finance/euro-iban-wise-ifast.md)
 - [ITIN 官方申请：W-7、税务用途与材料](../finance/itin-w7.md)
 - [香港高才通与优才：资格、申请和身份证](../identity/hong-kong-talent-schemes.md)
-- [香港银行开户方式比较](../comparisons/hk-banks.md)
+- [香港银行开户表格](../finance/README.md#香港银行开户)
 
-[金融基建](../finance/README.md) · [身份与居留](../identity/README.md)
+[美国税号与账户表格](../finance/README.md#美国税号与账户) · [汇款与多币种账户表格](../finance/README.md#汇款与多币种账户) · [香港人才计划表格](../identity/README.md#香港人才计划)
 
 ## 签证
 
@@ -25,9 +25,7 @@
 - [毛里求斯 Premium Visa：远程工作长住申请](../identity/mauritius-premium-visa.md)
 - [西班牙国际远程工作签证：2026 门槛与 2027 变化](../identity/spain-digital-nomad-visa.md)
 - [阿尔巴尼亚数字移动工作者 Unique Permit](../identity/albania-digital-mobile-worker.md)
-- [数字游民签证与远程工作居留比较](../comparisons/digital-nomad-visas.md)
-
-[身份与居留](../identity/README.md)
+- [数字游民与远程工作签证表格](../identity/README.md#数字游民与远程工作签证)
 
 ## 做内容
 
@@ -39,6 +37,6 @@
 - [数字资产支付卡：美国与欧洲居民的资格、牌照和费用](../finance/regulated-stablecoin-cards.md)
 - [个人购汇和跨境汇款：真实用途与官方通道](../finance/foreign-exchange-remittance.md)
 
-[网络与节点](../network/README.md) · [金融基建](../finance/README.md)
+[X 创作者收益表格](../network/README.md#x-创作者收益) · [账号安全与 IP 信誉表格](../network/README.md#账号安全与-ip-信誉) · [数字资产支付卡表格](../finance/README.md#持牌数字资产支付卡)
 
 [返回首页](../README.md)
