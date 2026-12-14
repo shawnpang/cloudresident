@@ -1,0 +1,70 @@
+---
+import '../styles/global.css';
+import { categories } from '../lib/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = '云居民基础设施知识库',
+  description = '面向华人云居民的一站式基础设施知识库。',
+} = Astro.props;
+const pageTitle = title === '云居民基础设施知识库' ? `Cloud Resident · ${title}` : `${title} · Cloud Resident`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#f8f8f3" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{pageTitle}</title>
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳转到正文</a>
+    <header class="site-header" data-pagefind-ignore="all">
+      <div class="header-inner shell">
+        <a href="/" class="brand" aria-label="Cloud Resident 首页">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span class="brand-text"><strong>Cloud Resident</strong><small>云居民基础设施知识库</small></span>
+        </a>
+        <nav class="main-nav" aria-label="主导航">
+          {Object.entries(categories).map(([slug, category]) => (
+            <a href={`/${slug}/`} aria-current={Astro.url.pathname === `/${slug}/` ? 'page' : undefined}>{category.title}</a>
+          ))}
+          <a href="/guides/" aria-current={Astro.url.pathname === '/guides/' ? 'page' : undefined}>实操教程</a>
+          <a href="/changelog/" aria-current={Astro.url.pathname === '/changelog/' ? 'page' : undefined}>更新日志</a>
+        </nav>
+        <a class="header-search" href="/search/" aria-label="搜索文章">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 4.2 4.2"></path></svg>
+          <span>搜索</span>
+        </a>
+      </div>
+    </header>
+    <main id="main-content"><slot /></main>
+    <footer class="site-footer" data-pagefind-ignore="all">
+      <div class="shell footer-inner">
+        <div>
+          <a href="/" class="footer-brand">Cloud Resident <span>云居民</span></a>
+          <p>把分散的信息，整理成清晰的路径。</p>
+        </div>
+        <div class="footer-links" aria-label="页脚导航">
+          <a href="/guides/">实操教程</a>
+          <a href="/tags/">全部标签</a>
+          <a href="/changelog/">更新日志</a>
+          <a href="/search/">搜索</a>
+        </div>
+      </div>
+      <div class="shell footer-bottom">
+        <p>仅整理合法、官方的公开路径与个人合规经验；不提供代办，不保证成功，不提供规避法律法规、监管要求或服务商条款的操作指引。</p>
+        <span>cloudresident.guide</span>
+      </div>
+    </footer>
+  </body>
+</html>

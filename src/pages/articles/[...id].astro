@@ -1,0 +1,48 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { categories, formatDate, tagUrl } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const articles = await getCollection('articles');
+  return articles.map((article) => ({ params: { id: article.id }, props: { article } }));
+}
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { article } = Astro.props;
+const { Content } = await render(article);
+const data = article.data;
+const category = categories[data.category];
+const audience = Array.isArray(data.audience) ? data.audience : [data.audience];
+const statusClass = { '有效': 'status-valid', '有变化': 'status-changed', '已失效': 'status-expired' }[data.status];
+---
+<BaseLayout title={data.title} description={data.description}>
+  <article class="article-wrap" data-pagefind-body>
+    <div class="breadcrumb"><a href="/">首页</a><span>/</span><a href={`/${data.category}/`}>{category.title}</a><span>/</span><span>文章</span></div>
+    <header class="article-header">
+      <a class="article-category" href={`/${data.category}/`}>{category.title} ↗</a>
+      <h1>{data.title}</h1>
+      {data.description && <p class="description">{data.description}</p>}
+      <div class="article-meta">
+        <span class:list={['status', statusClass]}>状态：{data.status}</span>
+        <span class="verified">最后验证时间：<time datetime={formatDate(data.lastVerified)}>{formatDate(data.lastVerified)}</time></span>
+      </div>
+    </header>
+    {data.example && <div class="example-banner"><strong>示例内容</strong>本页为占位示例，不包含真实操作建议；日期、状态和全部内容仅用于展示，不代表实际核验结果。</div>}
+    <div class="article-details">
+      <section class="detail-block"><h2>适用人群</h2><ul>{audience.map((item) => <li>{item}</li>)}</ul></section>
+      <section class="detail-block"><h2>所需条件</h2><ul>{data.requirements.map((item) => <li>{item}</li>)}</ul></section>
+      <section class="detail-block"><h2>材料清单</h2><ul>{data.materials.map((item) => <li>{item}</li>)}</ul></section>
+    </div>
+    <div class="prose-content"><Content /></div>
+    <div class="article-facts">
+      <section><h2>费用</h2><p>{data.cost}</p></section>
+      <section>
+        <h2>来源</h2>
+        {data.sources.length > 0 ? <ul class="source-list">{data.sources.map((source) => <li><a href={source.url} rel="noopener noreferrer">{source.label} ↗</a></li>)}</ul> : <p>暂无来源。</p>}
+      </section>
+    </div>
+    {data.tags.length > 0 && <section class="article-tags"><h2>文章标签</h2><div class="tag-list">{data.tags.map((tag) => <a class="tag" href={tagUrl(tag)}>{tag}</a>)}</div></section>}
+  </article>
+</BaseLayout>

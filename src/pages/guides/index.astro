@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleList from '../../components/ArticleList.astro';
+import { sortArticles } from '../../lib/site';
+
+const articles = sortArticles((await getCollection('articles')).filter((article) => article.data.tags.includes('实操教程')));
+const hasOnlyExamples = articles.length > 0 && articles.every((article) => article.data.example);
+---
+<BaseLayout title="实操教程" description="按步骤整理的文章与教程索引。">
+  <div class="shell">
+    <header class="page-intro"><div class="breadcrumb"><a href="/">首页</a><span>/</span><span>实操教程</span></div><div class="section-kicker">教程索引</div><h1>实操教程</h1><p>{hasOnlyExamples ? '汇集按步骤整理的内容。目前仅有示例占位文章，不包含真实操作指引。' : '汇集按步骤整理的内容。'}</p></header>
+    <section class="listing-section" aria-label="实操教程列表">
+      <div class="listing-bar"><strong>教程文章</strong><span>共 {articles.length} 篇</span></div>
+      <ArticleList articles={articles} />
+    </section>
+  </div>
+</BaseLayout>

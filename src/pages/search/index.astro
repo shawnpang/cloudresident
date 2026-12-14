@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+<BaseLayout title="搜索" description="搜索知识库文章。">
+  <link slot="head" href="/pagefind/pagefind-component-ui.css" rel="stylesheet" />
+  <script slot="head" is:inline type="module" src="/pagefind/pagefind-component-ui.js"></script>
+  <div class="shell">
+    <header class="page-intro"><div class="breadcrumb"><a href="/">首页</a><span>/</span><span>搜索</span></div><div class="section-kicker">站内搜索</div><h1>搜索知识库</h1><p>输入关键词，查找文章中的内容。</p></header>
+    <section class="listing-section" aria-label="搜索文章">
+      <div class="search-panel">
+        <pagefind-input placeholder="输入关键词搜索文章"></pagefind-input>
+        <pagefind-summary default-message="输入关键词开始搜索"></pagefind-summary>
+        <pagefind-results></pagefind-results>
+        <noscript>请启用 JavaScript 以使用站内搜索。</noscript>
+        {import.meta.env.DEV && <p class="search-hint">本地开发模式下暂不生成搜索索引；请先构建并预览站点以使用搜索。</p>}
+      </div>
+    </section>
+  </div>
+</BaseLayout>
